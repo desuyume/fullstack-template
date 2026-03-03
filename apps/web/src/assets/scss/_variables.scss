@@ -1,0 +1,37 @@
+$base-font-size: 16px;
+
+//design breakpoint
+$design-mobile-width: 360px;
+$design-tablet-width: 768px;
+$design-laptop-width: 1024px;
+$design-desktop-width: 1920px;
+
+//frontend breakpoint
+$mobile-w: 360px;
+$tablet-w: 768px;
+$laptop-w: 1024px;
+$desktop-w: 1440px;
+
+$color-bg: #0a0a0f;
+$color-surface: #12111a;
+$color-surface2: #1c1a28;
+$color-surface3: #241f35;
+$color-border: #2a2640;
+$color-border2: #3d3860;
+$color-accent: #8b5cf6;
+$color-accent2: #6d28d9;
+$color-accent-glow: rgba(139, 92, 246, 0.3);
+$color-pink: #ec4899;
+$color-green: #10b981;
+$color-yellow: #f59e0b;
+$color-blue: #3b82f6;
+$color-text: #e8e6f0;
+$color-muted: #7c7a8e;
+$color-muted2: #4e4c60;
+$color-msg-out: rgba(139, 92, 246, 0.18);
+$color-msg-in: #1c1a28;
+
+$font-main: 'DM Sans', sans-serif;
+$font-secondary: 'Syne', sans-serif;
+
+$transition-primary: all 0.25s ease-in-out;

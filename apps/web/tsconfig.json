@@ -1,0 +1,30 @@
+{
+  "extends": "@template/config-typescript/nextjs",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@api/*": ["./src/api/*"],
+      "@styles/*": ["./src/assets/scss/*"],
+      "@constants/*": ["./src/constants/*"],
+      "@base/*": ["./src/components/base/*"],
+      "@common/*": ["./src/components/common/*"],
+      "@content/*": ["./src/components/content/*"],
+      "@modals/*": ["./src/components/modals/*"],
+      "@pages/*": ["./src/components/pages/*"],
+      "@helpers/*": ["./src/helpers/*"],
+      "@hooks/*": ["./src/hooks/*"],
+      "@contexts/*": ["./src/contexts/*"],
+      "@store/*": ["./src/store/*"],
+      "@types/*": ["./src/types/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"]
+}
